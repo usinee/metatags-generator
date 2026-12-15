@@ -6,15 +6,6 @@ The original generator with dynamic Tumblr Featured Tags. The standalone Feature
 
 The interface shares the Tumblr theme’s Lausanne 500/700/750 font URLs, palette, fixed glass header (8px blur), spacing, rounded controls and typography. Styling is embedded in `index.html`, so the existing deployment workflow does not require changes. If updating an existing repository to this release, replace `index.html` and `.github/workflows/sync-and-deploy.yml`, and add `icons/` and `scripts/add_page_metadata.py`. The Featured Tags scraper remains unchanged. Hosted fonts require a connection to Tumblr’s asset host, with Helvetica Neue/Arial as a fallback.
 
-## Publish
-
-1. Create a public GitHub repository (e.g. `usinee-post-generator`).
-2. Extract this ZIP and upload its contents to the repository root, including the hidden `.github/workflows/sync-and-deploy.yml` directory. With GitHub's web editor, you can create that file by entering its full path; GitHub Desktop or git can also upload all files together.
-3. In repository Settings → Pages, set Build and deployment → Source to **GitHub Actions** (not Deploy from a branch).
-4. Open Actions → Sync Tumblr tags and deploy generator → Run workflow, using your default branch. If needed enable Actions first.
-5. Open the published URL shown under Settings → Pages or in the workflow deployment.
-
-No API keys, proxy, custom Tumblr changes or server configuration required. GitHub Pages hosts `index.html`, the icons and generated `featured-tags.json`.
 
 ## Automatic synchronization
 
